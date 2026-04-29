@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Test Domain</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            color: #fff;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 50px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        .box {
+            margin: 30px auto;
+            padding: 20px;
+            width: 300px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚀 Domain Connected Successfully!</h1>
+        <p>If you are seeing this page, your DNS setup is working.</p>
+
+        <div class="box">
+            <p><strong>Domain:</strong> yourdomain.sa</p>
+            <p><strong>Status:</strong> Active</p>
+            <p><strong>DNS:</strong> Managed via AWS Route 53</p>
+        </div>
+
+        <p>🎉 Congrats! Your setup is complete.</p>
+    </div>
+
+</body>
+</html>
